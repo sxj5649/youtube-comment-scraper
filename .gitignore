@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Exported results & sensitive cookies
+采集导出结果/
+*.xlsx
+*.csv
+*.json
+*cookies*.txt
+.env
