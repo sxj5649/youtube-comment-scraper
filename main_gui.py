@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-YouTube 评论全量采集工具 - PySide6 图形界面
+YouTube 评论全量采集工具 - PyQt5 图形界面
 """
 
 import os
