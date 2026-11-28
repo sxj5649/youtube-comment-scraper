@@ -82,6 +82,18 @@ pip install -r requirements.txt
 
 ---
 
+## 🤝 Contact & Connect
+
+If you are interested in **Python automation, web scraping, AI tools, or building fun side projects**, feel free to connect with me on WeChat! Looking forward to meeting like-minded friends and developers.
+
+<p align="left">
+  <img src="docs/wechat_qr.png" width="220" alt="WeChat QR Code" />
+</p>
+
+*(Please mention **GitHub** when adding me!)*
+
+---
+
 ## ⚠️ Disclaimer
 
 This project is intended solely for educational purposes, technical research, and personal data analysis. Please comply with YouTube's Terms of Service, maintain reasonable request intervals, and do not use this tool for commercial abuse or unauthorized mass scraping.
